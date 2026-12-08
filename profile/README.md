@@ -4,7 +4,7 @@
 
 ## 프로젝트
 
-- [Masil](https://github.com/masil-travel/masil): 지도, 일정, 정산, 항공편, 체크리스트를 한 곳에서 다루는 여행 서비스
+- [Masil](https://github.com/masilapp/masil): 지도, 일정, 정산, 항공편, 체크리스트를 한 곳에서 다루는 여행 서비스
 
 ## 기술 스택
 

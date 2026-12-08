@@ -1,12 +1,10 @@
-# Resfeber
+# Masil
 
 여행 장소·일정·정산을 친구와 함께 지도 위에서 공유하는 모바일 웹 서비스를 만드는 팀입니다.
 
-> 스웨덴어 "Resfeber": 여행이 시작되기 전 여행자의 가슴이 두근거리는 감정
-
 ## 프로젝트
 
-- [Resfeber](https://github.com/Resfeber-team/Resfeber): 지도, 일정, 정산, 항공편, 체크리스트를 한 곳에서 다루는 여행 서비스
+- [Masil](https://github.com/masil-travel/masil): 지도, 일정, 정산, 항공편, 체크리스트를 한 곳에서 다루는 여행 서비스
 
 ## 기술 스택
 
